@@ -1,8 +1,7 @@
 from pages import menu_page
 
 def test_add_espresso_to_cart(driver):
-    page = menu_page.MenuPage(driver)
-    page.open("https://coffee-cart.app/")
+    page = menu_page.MenuPage(driver).open()
 
     before = page.amount_from_checkout()          # напр. 30.00
     page.add_espresso()
